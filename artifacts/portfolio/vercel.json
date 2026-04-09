@@ -1,0 +1,7 @@
+{
+  "outputDirectory": "dist/public",
+  "buildCommand": "pnpm run build",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/" }
+  ]
+}
