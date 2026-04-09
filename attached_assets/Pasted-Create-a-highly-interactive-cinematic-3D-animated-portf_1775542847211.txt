@@ -1,0 +1,68 @@
+Create a highly interactive, cinematic 3D animated portfolio website for a developer named Adarsh Bhardwaj. The website should not look like a traditional portfolio but instead feel like a storytelling experience driven by lighting and motion.
+
+The central concept of the website is a dark environment where the primary source of visibility is a hanging torch light. The torch should be positioned at the top of the screen, acting like a spotlight that reveals content as the user interacts and scrolls.
+
+At the start of the website, the screen should be mostly dark with minimal ambient lighting. Display the name "Adarsh Bhardwaj" prominently in the hero section. A visible lever switch should be placed on the screen (either as a stylized UI element or a 3D object). When the user clicks the lever, it should toggle the lighting state:
+
+* When ON: the torch turns on, illuminating the scene with a focused spotlight.
+* When OFF: the environment becomes dark, with only subtle UI glow or minimal visibility.
+
+The torch should behave like a dynamic spotlight. As the user scrolls down the page, the torch should smoothly follow the scroll direction, moving vertically and slightly adjusting its angle to highlight each section. This should create a “reveal” effect where sections become visible only when the light reaches them.
+
+The website should be built using React for UI structure, Three.js (via React Three Fiber) for 3D rendering, and Framer Motion for smooth animations and transitions. Use Vite as the build tool.
+
+The design must follow a dark, immersive theme with smooth transitions, subtle fog effects, and realistic lighting. Avoid clutter and maintain high performance (smooth 60fps).
+
+Sections to include:
+
+1. Hero Section:
+   Display the name “Adarsh Bhardwaj” with a tagline like “Full Stack Developer | ML Enthusiast”. The torch initially highlights this area. Include subtle animation on text and light movement.
+
+2. About Section:
+   Introduce Adarsh as a full-stack developer with expertise in Node.js and modern web technologies. Mention passion for building scalable applications and integrating machine learning into production systems. Highlight strong problem-solving skills and innovative thinking. 
+
+3. Education Section:
+   Show education details in a clean layout:
+
+* B.Tech in Computer Science from VIT Bhopal University (Expected 2028, CGPA 8.66)
+* Coursework: Data Structures, Web Programming, OOP, DBMS, Python, Java
+* Certifications: FreeCodeCamp Responsive Web Design (98%), NPTEL Cloud Computing 
+
+4. Projects Section:
+   Display projects using interactive cards or 3D panels:
+
+* Land Price Prediction Model (Python, Pandas, Scikit-Learn): data preprocessing, feature scaling, ML modeling
+* Full-Stack Web Application (Node.js, Express, MongoDB, React): authentication, CRUD operations, responsive UI 
+
+Each project should be revealed as the torch light moves over it, possibly with hover or motion effects.
+
+5. Skills Section:
+   Present skills in an interactive or animated format:
+
+* Languages: Python, JavaScript, Java, C++, PHP
+* Frontend: React, HTML, CSS
+* Backend: Node.js, Express
+* Databases: MongoDB, MySQL, PostgreSQL
+* Tools: Git, Docker, Vercel 
+
+Consider using floating icons or subtle 3D arrangements.
+
+6. Contact Section:
+   Minimal and clean. Include email, LinkedIn, and GitHub. This section should be softly illuminated when reached.
+
+Additional Features:
+
+* Smooth scroll-based animation
+* Torch light intensity and angle changes
+* Optional mouse-based light movement
+* Sound effect when toggling the lever
+* Realistic shadows and soft edges for lighting
+* Responsive design (works on desktop primarily, mobile simplified)
+
+Performance Considerations:
+
+* Optimize 3D assets
+* Avoid heavy models
+* Maintain smooth frame rate
+
+The final result should feel like a guided experience where the user explores the developer’s profile through light and motion rather than static sections.

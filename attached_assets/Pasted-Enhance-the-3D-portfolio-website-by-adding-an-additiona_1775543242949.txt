@@ -1,0 +1,43 @@
+Enhance the 3D portfolio website by adding an additional interactive lighting feature where the torch light dynamically follows the user’s cursor movement.
+
+In this feature, the torch should behave like a real-time spotlight controlled by the mouse position. Wherever the user moves their cursor on the screen, the light should smoothly follow and illuminate that specific area. This should create an immersive effect where the user can explore the content by “shining” the light across the screen.
+
+Requirements for this feature:
+
+1. Cursor-Based Torch Movement:
+
+* Track the user’s mouse position continuously.
+* Map the cursor position to the 3D scene coordinates.
+* The spotlight should move or rotate based on the cursor, creating a realistic flashlight effect.
+* Movement should be smooth and slightly delayed (using interpolation/lerp) to feel natural, not jittery.
+
+2. Lighting Behavior:
+
+* Use a spotlight with soft edges (penumbra) and realistic falloff.
+* The illuminated area should be focused, with the rest of the screen remaining darker.
+* Light intensity can slightly increase near the cursor center and fade outward.
+
+3. Interaction with Existing System:
+
+* This cursor-controlled torch should work alongside the main hanging torch system.
+* When the lever switch is OFF → both lights are disabled (complete darkness).
+* When ON → the hanging torch follows scroll, and the cursor torch adds interactive control.
+
+4. Section Highlighting:
+
+* As the cursor torch moves over sections (About, Skills, Projects, etc.), those sections should become more visible or highlighted.
+* You can increase brightness, opacity, or trigger subtle animations when illuminated.
+
+5. Performance Optimization:
+
+* Ensure smooth rendering at 60fps.
+* Avoid excessive re-renders; use efficient animation loops (e.g., requestAnimationFrame or useFrame in React Three Fiber).
+* Optimize calculations when mapping cursor to 3D space.
+
+6. Optional Enhancements:
+
+* Add slight delay or inertia to the torch movement for realism.
+* Add subtle glow or bloom effect around the light.
+* Add a faint circular vignette to simulate darkness outside the torch beam.
+
+The final effect should feel like the user is holding a flashlight and actively exploring the portfolio, discovering content by moving their cursor across the screen.
