@@ -1,0 +1,46 @@
+Analyze my entire project and fix all inconsistencies, dependency issues, and deployment errors.
+
+Goals:
+1. Convert the project into a clean, production-ready structure that can be deployed directly on Vercel.
+2. Remove all unnecessary files, unused libraries, duplicate configs, and conflicting dependencies.
+3. Ensure there is ONLY ONE package.json at the root (no multiple environments unless absolutely necessary).
+4. If frontend and backend are separate, merge them into a single Vercel-compatible structure:
+   - Frontend (React / Next.js / static) in root
+   - Backend APIs inside /api (Vercel serverless functions)
+5. Fix all TypeScript config issues (tsconfig conflicts, base configs, etc.).
+6. Ensure proper build and start scripts:
+   - "build"
+   - "dev"
+   - "start" (if needed)
+7. Remove Replit-specific files/configs that are not needed for Vercel:
+   - .replit
+   - replit.nix (if exists)
+   - unnecessary scripts
+8. Fix all import paths and module resolution errors.
+9. Ensure environment variables are properly handled using .env (no hardcoding secrets).
+10. Optimize dependencies:
+   - Remove unused packages
+   - Install missing required ones
+   - Fix version conflicts
+11. Make sure the app runs locally with:
+   npm install
+   npm run build
+   npm start OR npm run dev
+12. Ensure the project follows Vercel deployment standards:
+   - No custom server unless converted to serverless functions
+   - APIs inside /api folder
+   - Static/frontend properly configured
+13. If needed, convert project to Next.js for seamless Vercel deployment.
+14. Generate a vercel.json file only if required.
+15. Ensure final project can be deployed by just:
+   - pushing to GitHub
+   - importing into Vercel
+   - clicking deploy (NO extra setup)
+
+After fixing:
+- Show the final folder structure
+- Show updated package.json
+- List all changes made
+- Confirm deployment steps
+
+Do NOT ask questions. Make best decisions automatically and fully fix the project.
